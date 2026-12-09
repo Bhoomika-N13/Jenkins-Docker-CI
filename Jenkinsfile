@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Users\bhoom\anaconda3\python.exe app.py'
+                bat 'C:\\Users\\bhoom\\anaconda3\\python.exe app.py'
             }
         }
 
